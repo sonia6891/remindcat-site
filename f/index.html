@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>謝謝您的回覆｜喵！別忘了！</title>
+<link rel="icon" href="/assets/img/favicon.png">
+<!-- 挽回信的回答頁（2026-12-12）：信裡的按鈕開 /f/?t=<代碼>&r=<原因>。答案直接送到工作站的 winback-feedback，
+     那邊用代碼確認是誰；這一頁什麼都不存。跟《喵的，又要上班了》的回答頁同一套問題。 -->
+<style>
+:root{--bg:#fbeedd;--card:#fff8ef;--soft:#fbeedd;--ink:#4a2c1d;--muted:#7a5a48;--line:#ecd9c4;--orange:#e8743b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+.wrap{max-width:520px;margin:0 auto;padding:24px 16px 40px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:17px;margin-bottom:16px}
+.brand img{width:36px;height:36px;border-radius:9px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px 20px}
+.cat{display:block;margin:0 auto 6px;width:130px;height:auto}
+h1{font-size:21px;text-align:center;margin:4px 0 14px}
+h2{font-size:16px;margin:20px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{grid-template-columns:1fr 1fr 1fr}
+button.chip{font:inherit;font-size:15px;font-weight:700;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 6px;cursor:pointer}
+button.chip.on{background:var(--orange);border-color:var(--orange);color:#fff}
+textarea{width:100%;min-height:110px;font:inherit;font-size:15px;color:var(--ink);background:var(--soft);border:1.5px solid var(--line);border-radius:12px;padding:12px}
+.send{display:block;width:100%;margin-top:14px;font:inherit;font-size:17px;font-weight:800;color:#fff;background:var(--orange);border:0;border-radius:999px;padding:13px;cursor:pointer}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+.saved{font-size:13px;color:#3d7a52;min-height:20px;text-align:center}
+.done{text-align:center}
+.hide{display:none}
+a{color:var(--orange)}
+</style></head><body><div class="wrap">
+<div class="brand"><img src="/assets/img/apple-touch-icon.png" alt="">喵！別忘了！</div>
+<div class="card" id="form">
+  <img class="cat" src="/assets/img/cat-thinking.png" alt="">
+  <h1>謝謝您願意告訴我 🐾</h1>
+  <h2>關掉續訂的主要原因是？</h2>
+  <div class="grid" data-k="reason">
+    <button class="chip" data-v="price">💰 價格</button>
+    <button class="chip" data-v="feature">🧩 少了功能</button>
+    <button class="chip" data-v="bug">🐛 遇到問題</button>
+    <button class="chip" data-v="notneeded">😴 暫時用不到</button>
+    <button class="chip" data-v="other" style="grid-column:1/-1">💬 其他原因</button>
+  </div>
+  <h2>如果之後改善了，您會考慮回來嗎？</h2>
+  <div class="grid grid3" data-k="comeback">
+    <button class="chip" data-v="yes">會</button>
+    <button class="chip" data-v="maybe">也許</button>
+    <button class="chip" data-v="no">不會</button>
+  </div>
+  <h2>還有什麼想對我說的嗎？（可以不填）</h2>
+  <textarea id="c" placeholder="例如：希望多一個什麼功能、哪裡用起來不順手……"></textarea>
+  <div class="saved" id="s"></div>
+  <button class="send" id="go">送出</button>
+  <div class="note">每一則我都會親自看。—— Sonia</div>
+</div>
+<div class="card done hide" id="done">
+  <img class="cat" src="/assets/img/cat-sunny.png" alt="" style="width:180px">
+  <h1>收到了，真的謝謝您！</h1>
+  <p>您的意見會直接變成下一版的改進方向。<br>祝您每天輕輕鬆鬆，重要的事都不會忘記！🐾</p>
+  <p class="note">想再看看 App？<a href="https://apps.apple.com/app/id6830776430">打開 App Store</a></p>
+</div>
+</div>
+<script>
+const API = "https://bpovoxjdqdwhhlfwgpep.supabase.co/functions/v1/winback-feedback";
+const q = new URLSearchParams(location.search);
+const T = /^[0-9a-f]{24}$/.test(q.get("t") || "") ? q.get("t") : "";
+const R = ["price", "feature", "bug", "notneeded", "other"].includes(q.get("r")) ? q.get("r") : "";
+const s = document.getElementById("s");
+async function save(body) {
+  if (!T) { s.textContent = "這個連結好像不完整，可以直接回信告訴我 🙏"; return false; }
+  try {
+    const res = await fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ t: T }, body)) });
+    const j = await res.json(); if (!j.ok) throw 0; s.textContent = "已記下 ✓"; return true;
+  } catch (e) { s.textContent = "沒存到，請再按一次，或直接回信告訴我"; return false; }
+}
+document.querySelectorAll("[data-k]").forEach(g => g.addEventListener("click", e => {
+  const b = e.target.closest("button.chip"); if (!b) return;
+  g.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b));
+  save({ [g.dataset.k]: b.dataset.v });
+}));
+if (R) { const b = document.querySelector('[data-k="reason"] [data-v="' + R + '"]'); if (b) { b.classList.add("on"); save({ reason: R }); } }
+document.getElementById("go").addEventListener("click", async () => {
+  const c = document.getElementById("c").value.trim();
+  if (c && !(await save({ comment: c }))) return;
+  document.getElementById("form").classList.add("hide"); document.getElementById("done").classList.remove("hide"); scrollTo(0, 0);
+});
+</script></body></html>
