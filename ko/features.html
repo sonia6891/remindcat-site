@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>야옹! 잊지 마! 전체 기능: 가계부, 가계부 나누기·더치페이, 분석, 구독·청구서 알림, AI 비서</title>
-  <meta name="description" content="'야옹! 잊지 마!'의 모든 기능: 눌러서 또는 말로 쓰는 가계부, 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서. 은행 연결 없음.">
+  <title>전체 기능: 가계부, 더치페이, 구독 관리, 납부일 알림</title>
+  <meta name="description" content="&#x27;야옹! 잊지 마!&#x27; 전체 기능: 가계부, 더치페이, 카드 혜택과 할부, 예산과 리포트, 구독·무료 체험 알림, 카드값·공과금 납부일 알림, 캘린더, AI 비서. 은행 연동 없음.">
   <meta name="theme-color" content="#f08a4b">
   <link rel="canonical" href="https://remindcat.pocketjoystudio.com/ko/features.html">
   <link rel="alternate" hreflang="zh-Hant" href="https://remindcat.pocketjoystudio.com/features.html">
@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="https://remindcat.pocketjoystudio.com/features.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="야옹! 잊지 마!">
-  <meta property="og:title" content="야옹! 잊지 마! 전체 기능: 가계부, 가계부 나누기·더치페이, 분석, 구독·청구서 알림, AI 비서">
-  <meta property="og:description" content="'야옹! 잊지 마!'의 모든 기능: 눌러서 또는 말로 쓰는 가계부, 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서. 은행 연결 없음.">
+  <meta property="og:title" content="전체 기능: 가계부, 더치페이, 구독 관리, 납부일 알림">
+  <meta property="og:description" content="&#x27;야옹! 잊지 마!&#x27; 전체 기능: 가계부, 더치페이, 카드 혜택과 할부, 예산과 리포트, 구독·무료 체험 알림, 카드값·공과금 납부일 알림, 캘린더, AI 비서. 은행 연동 없음.">
   <meta property="og:image" content="https://remindcat.pocketjoystudio.com/assets/img/og-en.jpg">
   <meta property="og:url" content="https://remindcat.pocketjoystudio.com/ko/features.html">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,52 +25,80 @@
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "'야옹! 잊지 마!'로 뭘 할 수 있나요?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "가계부(눌러서 또는 말로), 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서."
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "'야옹! 잊지 마!'로 뭘 할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "가계부(눌러서 또는 말로), 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "구독이랑 무료 체험도 관리되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 구독이 갱신되기 전, 다른 서비스의 무료 체험이 끝나기 전에 미리 알려 드려서 계속 쓸지 생각할 시간이 생겨요. '분석'에서는 비슷한 구독도 찾아 줘요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "은행 연동 없이 쓸 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. '야옹! 잊지 마!'는 은행과 연결하지 않고, 카드 번호나 비밀번호도 묻지 않아요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "무료 버전이 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "없어요. 로그인 후 7일 동안 모든 기능이 무료이고, 8일째부터는 월간 또는 연간 구독이 필요해요. 기록은 그대로 남아요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "더치페이나 공유 가계부가 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 기록할 때 친구와 낸 사람을 고르면 내 몫을 계산해 줘요. 가족이나 친구를 초대해 같은 가계부에 함께 기록할 수도 있어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "iPhone과 Android는 다른가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "거의 같고, 둘 다 구독할 수 있어요. 홈 화면 위젯과 말로 가계부는 지금은 iPhone만 돼요. Android에서는 한 문장으로 입력해요."
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "은행을 연결해야 하나요?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "아니요. 카드 번호나 비밀번호도 묻지 않아요."
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://remindcat.pocketjoystudio.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "전체 기능",
+        "item": "https://remindcat.pocketjoystudio.com/ko/features.html"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "무료 버전이 있나요?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "없어요. 로그인 후 7일 동안 모든 기능이 무료이고, 8일째부터는 월간 또는 연간 구독이 필요해요. 기록은 그대로 남아요."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "더치페이가 되나요?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "네. 기록할 때 친구와 낸 사람을 고르면 내 몫을 계산해 줘요."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "iPhone과 Android는 다른가요?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "거의 같고, 둘 다 구독할 수 있어요. 홈 화면 위젯과 말로 가계부는 지금은 iPhone만 돼요. Android에서는 한 문장으로 입력해요."
-      }
-    }
-  ]
-}
+    ]
+  }
   </script>
 </head>
 <body>
@@ -105,7 +133,7 @@
 
   <section class="fsec" id="ledger">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/3-ledger.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/3-ledger.webp" alt="가계부 화면: 눌러서 기록하고 카드 혜택도 확인" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>✍️</b>가계부</span>
         <h2>눌러서도, 말로도 기록</h2>
@@ -119,7 +147,7 @@
   </section>
   <section class="fsec" id="books">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/4-books.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/4-books.webp" alt="가계부 나누기 화면: 여러 가계부, 더치페이, 저축 목표" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>📚</b>가계부 나누기·더치페이</span>
         <h2>가계부를 나누고, 더치페이도 계산</h2>
@@ -133,7 +161,7 @@
   </section>
   <section class="fsec" id="insights">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/5-analysis.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/5-analysis.webp" alt="분석 화면: 예산, 리포트, 앞으로 12개월" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>📊</b>분석</span>
         <h2>돈이 어디로 갔는지 한눈에</h2>
@@ -147,7 +175,7 @@
   </section>
   <section class="fsec" id="bills">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/6-subs.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/6-subs.webp" alt="구독 화면: 서비스별 다음 결제일과 알림" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>🔔</b>구독과 청구서</span>
         <h2>다음 결제 전에 먼저 알려 드려요</h2>
@@ -161,7 +189,7 @@
   </section>
   <section class="fsec" id="calendar">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/2-calendar.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/2-calendar.webp" alt="캘린더 화면: 결제일, 납부일, 일정, 할 일" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>📅</b>캘린더·일정·할 일</span>
         <h2>휴무, 약속, 할 일을 캘린더 하나에</h2>
@@ -175,7 +203,7 @@
   </section>
   <section class="fsec" id="assistant">
     <div class="wrap">
-      <div class="side reveal"><img src="../assets/shots/ko/7-ask.webp" alt="" width="540" height="1173" loading="lazy"></div>
+      <div class="side reveal"><img src="../assets/shots/ko/7-ask.webp" alt="AI 비서가 질문에 답하는 화면" width="540" height="1173" loading="lazy"></div>
       <div class="reveal">
         <span class="tag"><b>💬</b>AI 비서</span>
         <h2>궁금하면 AI 비서에게</h2>
@@ -211,7 +239,7 @@
   <section class="block" id="faq">
     <div class="wrap">
       <div class="head reveal"><h2>자주 묻는 질문</h2></div>
-      <div class="faq reveal"><details><summary>'야옹! 잊지 마!'로 뭘 할 수 있나요?</summary><p>가계부(눌러서 또는 말로), 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서.</p></details><details><summary>은행을 연결해야 하나요?</summary><p>아니요. 카드 번호나 비밀번호도 묻지 않아요.</p></details><details><summary>무료 버전이 있나요?</summary><p>없어요. 로그인 후 7일 동안 모든 기능이 무료이고, 8일째부터는 월간 또는 연간 구독이 필요해요. 기록은 그대로 남아요.</p></details><details><summary>더치페이가 되나요?</summary><p>네. 기록할 때 친구와 낸 사람을 고르면 내 몫을 계산해 줘요.</p></details><details><summary>iPhone과 Android는 다른가요?</summary><p>거의 같고, 둘 다 구독할 수 있어요. 홈 화면 위젯과 말로 가계부는 지금은 iPhone만 돼요. Android에서는 한 문장으로 입력해요.</p></details></div>
+      <div class="faq reveal"><details><summary>'야옹! 잊지 마!'로 뭘 할 수 있나요?</summary><p>가계부(눌러서 또는 말로), 여러 가계부와 더치페이, 카드 혜택과 할부, 예산과 리포트, 앞으로 12개월, 구독·청구서 알림, 캘린더·일정·할 일, AI 비서.</p></details><details><summary>구독이랑 무료 체험도 관리되나요?</summary><p>네. 구독이 갱신되기 전, 다른 서비스의 무료 체험이 끝나기 전에 미리 알려 드려서 계속 쓸지 생각할 시간이 생겨요. '분석'에서는 비슷한 구독도 찾아 줘요.</p></details><details><summary>은행 연동 없이 쓸 수 있나요?</summary><p>네. '야옹! 잊지 마!'는 은행과 연결하지 않고, 카드 번호나 비밀번호도 묻지 않아요.</p></details><details><summary>무료 버전이 있나요?</summary><p>없어요. 로그인 후 7일 동안 모든 기능이 무료이고, 8일째부터는 월간 또는 연간 구독이 필요해요. 기록은 그대로 남아요.</p></details><details><summary>더치페이나 공유 가계부가 되나요?</summary><p>네. 기록할 때 친구와 낸 사람을 고르면 내 몫을 계산해 줘요. 가족이나 친구를 초대해 같은 가계부에 함께 기록할 수도 있어요.</p></details><details><summary>iPhone과 Android는 다른가요?</summary><p>거의 같고, 둘 다 구독할 수 있어요. 홈 화면 위젯과 말로 가계부는 지금은 iPhone만 돼요. Android에서는 한 문장으로 입력해요.</p></details></div>
     </div>
   </section>
   <section class="block alt">
