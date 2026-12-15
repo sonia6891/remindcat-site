@@ -1,0 +1,32 @@
+# Meow! Don't Forget! (喵！別忘了！)
+
+> A money tracker and reminder app for iPhone and Android. Spending, subscriptions, bills, plans and to-dos live in one app, and it reminds you before a charge or due date. No bank connection. Formerly called RemindCat (提醒喵). Made by Pocket Joy Studio.
+
+## What it does
+- Log spending in one tap; on iPhone you can also say it ("Lunch 12.50"). On Android you type one sentence.
+- Multiple books (home, side job, trips), split costs with friends, invite family or friends to the same book, savings goals.
+- Card rewards (bonus categories and caps), installments and points.
+- Budgets, monthly reports, a 12-month outlook of upcoming charges, and a check for subscriptions that do the same thing.
+- Reminders before subscriptions renew and before other services' free trials end. Card bills, utilities and rent keep reminding until marked paid.
+- One calendar for charge dates, due dates, plans and to-dos.
+- AI Assistant: ask questions ("How much is due this month?") or add a plan in one sentence; 300 uses a month, asks for consent before AI features are used.
+- Local presets for card rewards and points in 19 countries and regions.
+- LINE reminders and a LINE group plan (trip planning, splits) in Taiwan, Japan and Thailand only.
+- No bank connection, no card numbers, no passwords, no ads. Data can be exported and the account deleted in the app.
+
+## Platforms and languages
+- iOS and Android. Home screen widgets and voice logging are iPhone only.
+- App languages: English, Traditional Chinese, Japanese, Thai, Korean.
+
+## Price
+- No free version. Every feature is free for 7 days after sign-in; after that a monthly or yearly subscription is needed. Records are kept.
+- Taiwan: NT$99 a month or NT$790 a year. Duo (2 people) and Family (4 people) plans are also available.
+- Other regions: the price is shown in the App Store or Google Play.
+
+## Links
+- Website: https://remindcat.pocketjoystudio.com/ (Traditional Chinese), /zh-Hans/, /en/, /ja/, /ko/, /th/
+- All features: https://remindcat.pocketjoystudio.com/en/features.html
+- App Store: https://apps.apple.com/app/id6830776430
+- Google Play: https://play.google.com/store/apps/details?id=com.renewcat.app
+- Privacy policy: https://renewcat-line-production.up.railway.app/privacy
+- Terms: https://renewcat-line-production.up.railway.app/terms

@@ -3,149 +3,420 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>RemindCat – 支払い・サブスク管理</title>
-  <meta name="description" content="RemindCat はサブスク・請求書・予定・ToDo をまとめて記録し、期限の前にお知らせします。AIアシスタントを LINE グループに招待すれば、旅行の予定もみんなで聞けます。">
+  <title>ニャー！お忘れなく！｜家計簿アプリ・サブスク管理・支払い忘れ防止</title>
+  <meta name="description" content="家計簿もサブスク管理も、支払い日のお知らせも、予定とToDoもひとつのアプリで。銀行連携なし。カードの還元、割り勘、家族との共有も。ログイン後7日間はすべての機能が無料。">
   <meta name="theme-color" content="#f08a4b">
   <link rel="canonical" href="https://remindcat.pocketjoystudio.com/ja/">
   <link rel="alternate" hreflang="zh-Hant" href="https://remindcat.pocketjoystudio.com/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://remindcat.pocketjoystudio.com/zh-Hans/">
   <link rel="alternate" hreflang="en" href="https://remindcat.pocketjoystudio.com/en/">
   <link rel="alternate" hreflang="ja" href="https://remindcat.pocketjoystudio.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://remindcat.pocketjoystudio.com/ko/">
   <link rel="alternate" hreflang="th" href="https://remindcat.pocketjoystudio.com/th/">
   <link rel="alternate" hreflang="x-default" href="https://remindcat.pocketjoystudio.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="RemindCat – 支払い・サブスク管理">
-  <meta property="og:description" content="RemindCat はサブスク・請求書・予定・ToDo をまとめて記録し、期限の前にお知らせします。AIアシスタントを LINE グループに招待すれば、旅行の予定もみんなで聞けます。">
+  <meta property="og:site_name" content="ニャー！お忘れなく！">
+  <meta property="og:title" content="ニャー！お忘れなく！｜家計簿アプリ・サブスク管理・支払い忘れ防止">
+  <meta property="og:description" content="家計簿もサブスク管理も、支払い日のお知らせも、予定とToDoもひとつのアプリで。銀行連携なし。カードの還元、割り勘、家族との共有も。ログイン後7日間はすべての機能が無料。">
   <meta property="og:image" content="https://remindcat.pocketjoystudio.com/assets/img/og-ja.jpg">
   <meta property="og:url" content="https://remindcat.pocketjoystudio.com/ja/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
-  </head>
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "ニャー！お忘れなく！",
+    "alternateName": [
+      "RemindCat"
+    ],
+    "url": "https://remindcat.pocketjoystudio.com/ja/",
+    "description": "家計簿もサブスク管理も、支払い日のお知らせも、予定とToDoもひとつのアプリで。銀行連携なし。カードの還元、割り勘、家族との共有も。ログイン後7日間はすべての機能が無料。",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "FinanceApplication",
+    "inLanguage": [
+      "zh-Hant",
+      "en",
+      "ja",
+      "th",
+      "ko"
+    ],
+    "image": "https://remindcat.pocketjoystudio.com/assets/img/apple-touch-icon.png",
+    "screenshot": "https://remindcat.pocketjoystudio.com/assets/shots/ja/1-poster.webp",
+    "downloadUrl": [
+      "https://apps.apple.com/app/id6830776430",
+      "https://play.google.com/store/apps/details?id=com.renewcat.app"
+    ],
+    "installUrl": [
+      "https://apps.apple.com/app/id6830776430",
+      "https://play.google.com/store/apps/details?id=com.renewcat.app"
+    ],
+    "sameAs": [
+      "https://apps.apple.com/app/id6830776430",
+      "https://play.google.com/store/apps/details?id=com.renewcat.app"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pocket Joy Studio",
+      "url": "https://pocketjoystudio.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "「ニャー！お忘れなく！」はどんなアプリ？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "家計簿アプリです。サブスク、請求書、予定、ToDoもまとめて管理でき、引き落とし日や支払い日の前にお知らせします。銀行連携は不要で、iPhone と Android で使えます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "サブスクや無料体験の管理はできますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "できます。サブスクの更新前や、ほかのサービスの無料体験が終わる前にお知らせするので、続けるかどうか考える時間があります。「分析」では、内容が似ているサブスクも見つけられます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "支払い忘れを防げますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "カード代、光熱費、家賃は「支払い済み」を押すまでお知らせが続きます。日本では公式アカウント @506phdes を追加すると、お知らせがLINEにも届きます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "銀行連携なしで使えますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "使えます。銀行との連携は不要で、カード番号やパスワードも求めません。タップか話しかけて、自分で記録します。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "お試しにお金はかかりますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "かかりません。ログイン後7日間はすべての機能が無料で、先払いも不要、終わっても自動で請求されません。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "7日間が終わるとどうなりますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "8日目からは定期購入（月額または年額）が必要です。無料版はありません。価格は地域によって異なり、App Store・Google Play に表示されます。それまでの記録はそのまま残り、購入すると元どおり使えます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "夫婦や家族で共有できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "できます。家族や友だちを招待して同じ帳簿に記録できます。ペアプランは2人、ファミリープランは4人（ご自身を含む）で、支払う人が枠を分け、みんながすべての機能を使えます。予定を一緒につけたり、ToDoやサブスクを共有したりもできます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "LINEグループはどう使いますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "幹事がアプリでグループ版を購入し、AIアシスタントをLINEグループに招待します。メンバーは無料でアプリも不要、1グループ最大10人。日本・台湾・タイで使えます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "iPhone と Android で違いはありますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ほとんど同じで、どちらでも購入できます。ホーム画面ウィジェットと話しかけての記録は今のところ iPhone のみ。Android ではひと言入力で記録します。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "解約はどうすればいいですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "定期購入は App Store または Google Play で管理されます。スマホのサブスクリプション設定からいつでも解約できます。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../ja/"><img src="../assets/img/icon-192.png" alt="" width="36" height="36">RemindCat</a>
-      <nav class="langs" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁中</a><a href="../en/" hreflang="en" lang="en" data-lang="en">EN</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a></nav>
+      <a class="brand" href=""><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>ニャー！お忘れなく！</span></a>
+      <nav class="nav" aria-label="メインメニュー">
+        <a href="features.html">機能</a>
+        <a href="#plans">プラン</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <details class="langs">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>日本語</summary>
+        <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a></nav>
+      </details>
+      <a class="btn red" href="#download">7日間無料で試す</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill">RemindCat・にゃ、忘れないで</span>
-        <h1>LINEグループに<br><em>AIアシスタント</em></h1>
-        <p class="lead">サブスク・請求書・予定・ToDo を期限の前にお知らせ。旅行の予定は、グループでそのまま聞くだけ。</p>
+        <span class="pill"><i>🐾</i>暮らしの「忘れた！」をこれひとつで</span>
+        <h1>お金と予定は、<br><em>ニャーが覚えてる</em></h1>
+        <p class="lede">家計簿、サブスク、請求書、ToDo、予定をひとつのアプリに。期限が近づくと先にお知らせします。</p>
         <div class="cta">
-      <a class="store" href="https://apps.apple.com/app/id6830776430" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.renewcat.app" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
-      <a class="store line" href="https://line.me/R/ti/p/@506phdes" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg><span><small>LINE公式アカウント</small><b>友だち追加</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6830776430" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.renewcat.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a><a class="store line" href="https://line.me/R/ti/p/@506phdes" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg><span><small>LINE公式アカウント</small><b>友だち追加</b></span></a>
         </div>
+        <ul class="note"><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>最初の7日間はすべての機能が無料</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>先払いは不要</li><li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone・Android</li></ul>
+        <p class="jump"><a href="#all">まずは機能を見てみる ↓</a></p>
       </div>
-      <div class="phone">
-        <div class="peek" aria-hidden="true"><img class="body" src="../assets/img/cat-peek-body.png" alt="" width="360" height="293"><img class="paw l" src="../assets/img/cat-peek-paw-left.png" alt="" width="138" height="132"><img class="paw r" src="../assets/img/cat-peek-paw-right.png" alt="" width="138" height="132"></div>
-        <img class="shot" src="../assets/img/hero-ja.jpg" alt="" width="640" height="849">
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="about">
-    <div class="wrap">
-      <h2>RemindCat とは？</h2>
-      <div class="what"><img src="../assets/img/cat-avatar.png" alt="" width="160" height="160"><p>RemindCat は「覚えておく」をかわりにやるアプリです。サブスクの引き落とし日、請求書の支払期限、お試しの終了日、週末の集合時間をまとめて記録し、期限の前にお知らせします。銀行との連携は不要。開けば今月いくら払うかがすぐわかります。</p></div>
-    </div>
-  </section>
-
-  <section class="block alt" id="features">
-    <div class="wrap">
-      <h2><em>ひと目</em>でわかる</h2>
-      <p class="sub">ほとんどの機能は無料で使えます。</p>
-      <div class="grid">
-      <div class="card"><img src="../assets/img/cat-calendar.png" alt="" loading="lazy" width="120" height="92"><h3>ホームとカレンダー</h3><p>これから7日間にやること、今月の支払い額がすぐわかる。引き落とし日、支払期限、予定をカレンダーにまとめて表示。</p></div>
-      <div class="card"><img src="../assets/img/cat-bell.png" alt="" loading="lazy" width="120" height="92"><h3>サブスク・請求書のお知らせ</h3><p>請求の前、お試しの終了・解約期限の前にそれぞれお知らせ。請求書は支払うまでお知らせ。</p></div>
-      <div class="card"><img src="../assets/img/cat-thinking.png" alt="" loading="lazy" width="120" height="92"><h3>AIアシスタント<span class="badge">PRO</span></h3><p>「今月いくら払う？」と聞くだけ。ひと言入力すると、予定・ToDo・サブスク・請求書に整理。</p></div>
-      <div class="card"><img src="../assets/img/cat-money.png" alt="" loading="lazy" width="120" height="92"><h3>節約<span class="badge">PRO</span></h3><p>値上げの検出、12か月の予測、重複しているサブスクと解約した場合の節約額。</p></div>
-      <div class="card"><img src="../assets/img/cat-pass.png" alt="" loading="lazy" width="120" height="92"><h3>ポイント</h3><p>会員カードやポイントの期限前にお知らせ。</p></div>
-      <div class="card"><img src="../assets/img/cat-sunny.png" alt="" loading="lazy" width="120" height="92"><h3>家族共有</h3><p>予定・ToDo・サブスクを家族と共有。無料、2人まで。</p></div>
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone poster"><img src="../assets/shots/ja/1-poster.webp" alt="" width="540" height="1173"></div>
+        <img class="cat" src="../assets/img/cat-bell.png" alt="" width="349" height="360">
+        <div class="sticker s1"><b>🔔</b>引き落とし前にお知らせ</div><div class="sticker s2"><b>🧾</b>話すだけで記録</div><div class="sticker s3"><b>📊</b>お金の行き先がひと目で</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="group">
+  <div class="who">
     <div class="wrap">
-      <h2>AIアシスタントを<em>LINEグループ</em>に</h2>
-      <p class="sub">旅行の予定をトークでさかのぼって探さなくていい。グループ版は別売りです（日本・台湾・タイ）。</p>
-      <div class="group">
+      <span>こんな人に</span>
+      <ul><li>家計簿をつけたい</li><li>サブスクが多い</li><li>支払いをよく忘れる</li><li>家族でお金を管理したい</li><li>みんなで旅行に行く</li></ul>
+    </div>
+  </div>
+
+  <section class="block night" id="all">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>どんなことができる？</h2>
+        <p>気になるところをタップすると、画面と説明が見られます。</p>
+      </div>
+      <div class="hub reveal"><a href="features.html#ledger"><b>✍️</b><strong>家計簿</strong><span>ワンタップで記録、話しかけてもOK</span></a><a href="features.html#books"><b>📚</b><strong>帳簿と割り勘</strong><span>自分・家族・旅行を分けて記録</span></a><a href="features.html#insights"><b>📊</b><strong>分析</strong><span>予算、レポート、今後12か月</span></a><a href="features.html#bills"><b>🔔</b><strong>サブスクと請求書</strong><span>引き落とし前、支払うまでお知らせ</span></a><a href="features.html#calendar"><b>📅</b><strong>カレンダー・予定・ToDo</strong><span>支払日も約束もひとつのカレンダーに</span></a><a href="features.html#assistant"><b>💬</b><strong>AIアシスタント</strong><span>「今月いくら払う？」と聞くだけ</span></a><a href="features.html#line"><b>💚</b><strong>LINEとグループ</strong><span>お知らせはLINEに、旅程はグループで</span></a><a href="features.html#local"><b>🌏</b><strong>国ごとのカードとポイント</strong><span>19の国・地域にテンプレート</span></a></div>
+      <div class="center"><a class="btn red big" href="features.html">すべての機能を見る →</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>毎日使うものは、ぜんぶここに</h2>
+        <p>銀行との連携は不要。開けば今月いくら払うかがすぐわかります。</p>
+      </div>
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/ja/3-ledger.webp" alt="家計簿の画面：今月あといくら使えるかがわかる" width="540" height="1173" loading="lazy"></div>
         <div>
-          <ol class="steps">
-        <li><b>RemindCat をグループに招待</b>幹事がアプリでグループ版を購入し、LINE公式アカウント RemindCat をグループに招待。</li>
-        <li><b>みんなで質問</b>グループで <code>にゃ 明日は何時に集合？</code> と送ると、みんなに見える形で答えます。</li>
-        <li><b>旅程をまとめる</b><code>にゃ 旅程まとめ</code> で話し合いを下書きに。幹事が <code>にゃ 旅程確定</code> で正式な旅程にすると、出発の前の晩にお知らせ。</li>
-          </ol>
-          <div class="facts"><div class="fact"><b>10人</b>1グループ最大</div><div class="fact"><b>支払うのは幹事だけ</b>ほかの人は無料・アプリ不要</div></div>
+          <span class="tag"><b>✍️</b>家計簿</span>
+          <h3>タップひとつで、<br><span>記録完了</span></h3>
+          <ul class="checks"><li>タップで記録、「ランチ 1200」と話しかけてもOK</li><li>今月あといくら使えるか、開けばわかる</li><li>カードの還元、分割払い、ポイントも記録</li></ul>
+          <a class="more" href="features.html#ledger">家計簿の機能をすべて見る →</a>
         </div>
-        <img class="shot" src="../assets/shots/ja-1-group.jpg" alt="" loading="lazy" width="540" height="960">
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/ja/5-analysis.webp" alt="分析の画面：予算、レポート、今後12か月" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📊</b>分析</span>
+          <h3>お金の行き先が、<br><span>ひと目でわかる</span></h3>
+          <ul class="checks"><li>予算：カテゴリごとに何割使ったか、超えそうならお知らせ</li><li>レポート：月ごと、カテゴリごとの支出</li><li>今後12か月の引き落とし予定</li></ul>
+          <a class="more" href="features.html#insights">分析で見られること →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/ja/6-subs.webp" alt="サブスクの画面：それぞれの引き落とし日" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🔔</b>サブスク・請求書</span>
+          <h3>次の引き落としの前に、<br><span>先にお知らせ</span></h3>
+          <ul class="checks"><li>サブスクの更新前、無料体験が終わる前にお知らせ</li><li>カード代、光熱費、家賃は「支払い済み」を押すまでお知らせ</li><li>似たようなサブスクを見つけられる</li></ul>
+          <a class="more" href="features.html#bills">サブスクと請求書の使い方 →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/ja/2-calendar.webp" alt="カレンダーの画面：予定、ToDo、引き落とし日" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>カレンダー</span>
+          <h3>シフトも約束もToDoも、<br><span>ひとつのカレンダーで</span></h3>
+          <ul class="checks"><li>引き落とし日、支払日、予定、ToDoをまとめて表示</li><li>予定の時間になればお知らせ、ToDoは終わったらチェック</li><li>にゃんシフトのシフト表もワンタップで取り込み</li></ul>
+          <a class="more" href="features.html#calendar">カレンダー・予定・ToDo →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/ja/8-group.webp" alt="LINEグループの画面：AIアシスタントが旅程をまとめる" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧳</b>みんなで旅行</span>
+          <h3>グループで話した旅行を、<br><span>そのまま旅程に</span></h3>
+          <ul class="checks"><li>AIアシスタントをLINEグループに招待</li><li>話し終わったら「にゃ 旅程まとめ」で旅程に</li><li>払うのは幹事だけ、メンバーは無料・アプリ不要</li></ul>
+          <a class="more" href="features.html#line">LINEグループの使い方 →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>ほかにも便利な機能</h2>
+      </div>
+      <div class="minis"><a class="mini reveal" href="features.html#books"><div class="pic"><img src="../assets/shots/ja/4-books.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>複数の帳簿・割り勘</h4><p>自分、家族、旅行を分けて記録。誰がいくら払ったかも計算します。</p></div></a><a class="mini reveal" href="features.html#line"><div class="pic"><img src="../assets/shots/ja/7-line.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>LINEでお知らせ</h4><p>公式アカウント @506phdes を追加すると、お知らせがLINEに届きます。</p></div></a><a class="mini reveal" href="features.html#assistant"><div class="pic"><img src="../assets/shots/ja-4-ask.jpg" alt="" width="540" height="960" loading="lazy"></div><div class="txt"><h4>AIアシスタント</h4><p>「来週の予定は？」と聞くだけ。ひと言で予定や請求書を追加。</p></div></a></div>
+    </div>
+  </section>
+
+  <section class="block" id="local">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>住んでいる国のカードとポイントに合わせて</h2>
+        <p>カードの還元、ポイント、分割払いは、スマホの地域に合わせてその国でよく使われる形になります。</p>
+      </div>
+      <div class="local reveal">
+        <div class="box">
+          <h3>地域ごとのテンプレートがある国・地域</h3>
+          <p>下の国・地域には、それぞれの言葉で現地の情報をもとにまとめたテンプレートがあります。ほかの地域は共通のテンプレートです。</p>
+          <ul class="chips"><li>台湾</li><li class="here">日本</li><li>韓国</li><li>アメリカ</li><li>タイ</li><li>香港</li><li>シンガポール</li><li>マレーシア</li><li>イギリス</li><li>カナダ</li><li>オーストラリア</li><li>ドイツ</li><li>フランス</li><li>スペイン</li><li>ブラジル</li><li>メキシコ</li><li>インドネシア</li><li>ベトナム</li><li>フィリピン</li></ul>
+        </div>
+        <div class="box">
+          <h3>日本ではこんな感じ</h3>
+          <ul class="eg"><li><b>🏪</b><span>ポイントアップの対象：コンビニ、飲食店、楽天市場、Amazon、ドラッグストア、海外利用</span></li><li><b>🎫</b><span>ポイント：楽天ポイント、Vポイント、PayPayポイント、Pontaポイント、dポイント</span></li><li><b>💳</b><span>分割払い・リボ払いも記録できます</span></li></ul>
+          <p class="note2">あくまでテンプレートとよく使われる名前で、カード会社の実際の条件ではありません。還元率や上限はお手持ちのカードに合わせて変えてください。</p>
+        </div>
       </div>
     </div>
   </section>
-  <section class="block alt" id="screens">
+
+  <section class="block alt" id="plans">
     <div class="wrap">
-      <h2><em>画面</em>を見る</h2>
-      <div class="shots">
-      <img src="../assets/shots/ja-2-overview.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-3-calendar.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-4-ask.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-5-voice.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-6-subs.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-7-forecast.jpg" alt="" loading="lazy" width="540" height="960">
-      <img src="../assets/shots/ja-8-points.jpg" alt="" loading="lazy" width="540" height="960">
+      <div class="head reveal">
+        <h2>まずは7日間無料で</h2>
+        <p>ログイン後7日間は、すべての機能を使えます。</p>
       </div>
+      <div class="plans">
+        <div class="plan reveal">
+          
+          <h3>最初の7日間</h3>
+          <div class="price">無料</div>
+          <p class="sub">ログインすると始まります</p>
+          <ul class="checks"><li>すべての機能を7日間</li><li>先払い不要、終わっても自動で請求されません</li><li>8日目からは定期購入が必要。記録はそのまま残ります</li></ul>
+          <a class="btn ghost" href="#download">無料でダウンロード</a>
+        </div>
+        <div class="plan reveal">
+          
+          <h3>月額</h3>
+          <div class="price word">月額</div>
+          <p class="sub">価格はお住まいの地域のストアで表示</p>
+          <ul class="checks"><li>家計簿、帳簿、分析、お知らせ</li><li>AIアシスタント 月300回</li><li>ストアでいつでも解約</li></ul>
+          <a class="btn ghost" href="#download">無料で試す</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">いちばんお得</span><img class="cat" src="../assets/img/cat-money.png" alt="" width="240" height="240" loading="lazy">
+          <h3>年額</h3>
+          <div class="price word">年額</div>
+          <p class="sub">機能は月額と同じ、年に一度のお支払い</p>
+          <ul class="checks"><li>家計簿、帳簿、分析、お知らせ</li><li>AIアシスタント 月300回</li><li>ストアでいつでも解約</li></ul>
+          <a class="btn red" href="#download">無料で試す</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-sunny.png" alt="" width="360" height="265" loading="lazy">
+        <div><h4>ペアプラン</h4><p>ふたりで、どちらもすべての機能を使えます。</p></div>
+        <div><h4>ファミリープラン（4人）</h4><p>最大4人で、みんながすべての機能を使えます。</p></div>
+      </div>
+      <div class="groups reveal">
+        <h4>グループ版（LINEグループ）</h4>
+        <p>日本・台湾・タイ・定期購入とは別売り・払うのは幹事だけ、1グループ最大10人・料金はアプリで表示</p>
+        <table><tr><td>旅行チケット<span>30日間でグループ全体200回、グループ通知30回</span></td></tr><tr><td>グループ年額<span>毎月グループ全体100回、グループ通知15回</span></td></tr><tr><td>質問の追加<span>一度に100回追加、期限なし</span></td></tr></table>
+      </div>
+      <p class="fine">価格は地域によって異なり、App Store・Google Play に表示されます。購入はアプリ内で、iPhone でも Android でもできます。定期購入は自動更新で、ストアの設定からいつでも解約できます。</p>
     </div>
   </section>
 
-  <section class="block" id="plans">
+  <section class="block" id="privacy">
     <div class="wrap">
-      <h2>無料版と <em>PRO</em></h2>
-      <div class="plans"><div class="plan"><h3>無料版</h3><div class="price">無料</div><p class="note">&nbsp;</p><ul><li>サブスクと請求書10件まで</li><li>お知らせ、ホーム、カレンダー</li><li>予定、ToDo、ポイント</li><li>テンプレート、領収書の貼り付け</li><li>家族共有（2人まで）</li></ul></div><div class="plan pro"><h3>RemindCat Pro</h3><div class="price">¥550<small>／月</small></div><p class="note">または ¥4,280／年</p><ul><li>件数無制限</li><li>AIアシスタント・ひと言で追加（合わせて月300回）</li><li>スクショ読み取り</li><li>値上げの検出、12か月の予測、重複サブスク</li><li>LINEでのお知らせ</li></ul></div><div class="plan"><h3>グループ版</h3><p class="note" style="margin-top:8px">PROとは別に購入・料金はアプリで表示</p><table class="prices"><tr><td>旅行チケット<span>30日間でグループ全体200問、グループ通知30回</span></td><td></td></tr><tr><td>グループ年間<span>毎月グループ全体100問、グループ通知15回</span></td><td></td></tr><tr><td>質問の追加<span>一度に100問追加、期限なし</span></td><td></td></tr></table></div></div>
-      <p class="fine">App Store での日本の価格です。実際の価格は App Store／Google Play の表示が優先されます。購入はアプリ内で行います。</p>
+      <div class="head reveal">
+        <h2>データは、あなたのもの</h2>
+      </div>
+      <div class="trust reveal"><div><b>🏦</b><strong>銀行との連携は不要</strong><span>カード番号やパスワードも不要です。</span></div><div><b>🤝</b><strong>AIは確認してから</strong><span>AIを使う前に必ず確認します。</span></div><div><b>🚫</b><strong>広告なし</strong><span>開けばあなたの記録だけ。</span></div><div><b>📤</b><strong>書き出し・削除</strong><span>データは書き出せて、アカウントはアプリ内で削除できます。</span></div></div>
     </div>
   </section>
 
-  <section class="block alt" id="privacy">
+  <section class="block alt" id="faq">
     <div class="wrap">
-      <h2>データは<em>あなたのもの</em></h2>
-      <div class="trust"><div><span>🏦</span>銀行との連携は不要。カード番号やパスワードは求めません</div><div><span>📱</span>アカウントなしでも使えます。ログインすると機種変更後も引き継げます</div><div><span>🤝</span>AI機能は同意してから使います</div><div><span>🚫</span>広告なし、アプリをまたいだトラッキングなし</div></div>
+      <div class="head reveal">
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq reveal"><details><summary>「ニャー！お忘れなく！」はどんなアプリ？</summary><p>家計簿アプリです。サブスク、請求書、予定、ToDoもまとめて管理でき、引き落とし日や支払い日の前にお知らせします。銀行連携は不要で、iPhone と Android で使えます。</p></details><details><summary>サブスクや無料体験の管理はできますか？</summary><p>できます。サブスクの更新前や、ほかのサービスの無料体験が終わる前にお知らせするので、続けるかどうか考える時間があります。「分析」では、内容が似ているサブスクも見つけられます。</p></details><details><summary>支払い忘れを防げますか？</summary><p>カード代、光熱費、家賃は「支払い済み」を押すまでお知らせが続きます。日本では公式アカウント @506phdes を追加すると、お知らせがLINEにも届きます。</p></details><details><summary>銀行連携なしで使えますか？</summary><p>使えます。銀行との連携は不要で、カード番号やパスワードも求めません。タップか話しかけて、自分で記録します。</p></details><details><summary>お試しにお金はかかりますか？</summary><p>かかりません。ログイン後7日間はすべての機能が無料で、先払いも不要、終わっても自動で請求されません。</p></details><details><summary>7日間が終わるとどうなりますか？</summary><p>8日目からは定期購入（月額または年額）が必要です。無料版はありません。価格は地域によって異なり、App Store・Google Play に表示されます。それまでの記録はそのまま残り、購入すると元どおり使えます。</p></details><details><summary>夫婦や家族で共有できますか？</summary><p>できます。家族や友だちを招待して同じ帳簿に記録できます。ペアプランは2人、ファミリープランは4人（ご自身を含む）で、支払う人が枠を分け、みんながすべての機能を使えます。予定を一緒につけたり、ToDoやサブスクを共有したりもできます。</p></details><details><summary>LINEグループはどう使いますか？</summary><p>幹事がアプリでグループ版を購入し、AIアシスタントをLINEグループに招待します。メンバーは無料でアプリも不要、1グループ最大10人。日本・台湾・タイで使えます。</p></details><details><summary>iPhone と Android で違いはありますか？</summary><p>ほとんど同じで、どちらでも購入できます。ホーム画面ウィジェットと話しかけての記録は今のところ iPhone のみ。Android ではひと言入力で記録します。</p></details><details><summary>解約はどうすればいいですか？</summary><p>定期購入は App Store または Google Play で管理されます。スマホのサブスクリプション設定からいつでも解約できます。</p></details></div>
+      <div class="center"><a class="more" href="features.html">すべての機能を見る →</a></div>
     </div>
   </section>
 
-  <section class="block end" id="contact">
+  <section class="end" id="download">
     <div class="wrap">
-      <img class="cat" src="../assets/img/cat-bell.png" alt="" width="130" height="134">
+      <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
       <h2>にゃ、忘れないで！</h2>
-      <p class="sub" style="color:#fff">iPhone 版・Android 版は App Store と Google Play で公開中です。</p>
-      <div class="cta">
-      <a class="store" href="https://apps.apple.com/app/id6830776430" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.renewcat.app" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
-      <a class="store line" href="https://line.me/R/ti/p/@506phdes" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg><span><small>LINE公式アカウント</small><b>友だち追加</b></span></a>
-      </div>
-      <p class="contact">ご質問・ご要望は LINE 公式アカウント <a href="https://line.me/R/ti/p/@506phdes">@506phdes</a> にメッセージをお送りください。</p>
+      <p>ログイン後7日間は、すべての機能を無料でお試しいただけます。</p>
+      <div class="cta"><a class="store" href="https://apps.apple.com/app/id6830776430" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.renewcat.app" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a><a class="store line" href="https://line.me/R/ti/p/@506phdes" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z"/></svg><span><small>LINE公式アカウント</small><b>友だち追加</b></span></a></div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek-body.png" alt="" width="360" height="293" loading="lazy">
+    <img class="cat" src="../assets/img/cat-bell.png" alt="" width="349" height="360" loading="lazy">
   </section>
-
+  </main>
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="https://renewcat-line-production.up.railway.app/privacy" rel="noopener">プライバシーポリシー（中国語）</a>
-        <a href="https://renewcat-line-production.up.railway.app/terms" rel="noopener">利用規約（中国語）</a>
-        <a href="https://line.me/R/ti/p/@506phdes" rel="noopener">お問い合わせ</a>
-      </nav>
-      <span>© 2026 RemindCat</span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">ニャー！お忘れなく！</div>
+        <p>家計簿・サブスク・請求書・予定・ToDo を期限の前にお知らせ</p>
+      </div>
+      <div><h5>アプリ</h5><a href="features.html">機能一覧</a><a href="#plans">プランと料金</a><a href="#faq">よくある質問</a></div>
+      
+      <div><h5>サポート</h5><a href="https://renewcat-line-production.up.railway.app/privacy" rel="noopener">プライバシーポリシー（中国語）</a><a href="https://renewcat-line-production.up.railway.app/terms" rel="noopener">利用規約（中国語）</a><a href="https://line.me/R/ti/p/@506phdes" rel="noopener">お問い合わせ（LINE @506phdes）</a></div>
+      <div class="copy"><span>iPhone 版・Android 版は App Store と Google Play で公開中</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>ニャー！お忘れなく！</strong><span>最初の7日間はすべての機能が無料</span></div>
+    <a class="btn red" id="dockbtn" href="#download">ダウンロード</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('remindcat-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('remindcat-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+      var chips = document.querySelectorAll('.chipnav a');
+      if (chips.length && 'IntersectionObserver' in window) {
+        var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { chips.forEach(function (c) { c.classList.toggle('on', c.getAttribute('href') === '#' + e.target.id); }); } }); }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('.fsec, #faq').forEach(function (s) { so.observe(s); });
+      }
+    })();
   </script>
 </body>
 </html>
