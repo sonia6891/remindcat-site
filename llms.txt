@@ -23,6 +23,19 @@
 - Taiwan: NT$99 a month or NT$790 a year. Duo (2 people) and Family (4 people) plans are also available.
 - Other regions: the price is shown in the App Store or Google Play.
 
+## 中文重點（台灣）
+- 《喵！別忘了！》是記帳＋提醒 App：記帳、訂閱管理、帳單繳費提醒、行程待辦放在同一個 App，扣款日、繳費日前先提醒。不用連銀行。
+- LINE 記帳：加官方帳號 @506phdes，傳「午餐 120」就記一筆；到期提醒傳到 LINE，按「已繳」就好（台灣、日本、泰國）。
+- 常見問法：記帳 App、LINE 記帳、訂閱管理 App、帳單提醒、繳費提醒、固定支出、分帳 App、共同記帳。
+- 台灣價格：登入後前 7 天全部功能免費；之後 NT$99／月或 NT$790／年。
+
+## Guides (Traditional Chinese)
+- [LINE 記帳怎麼用？](https://remindcat.pocketjoystudio.com/line-expense-tracking.html): log spending and get bill reminders inside LINE.
+- [訂閱太多怎麼管理？](https://remindcat.pocketjoystudio.com/subscription-management.html): audit and cancel subscriptions, free-trial endings.
+- [帳單與固定支出到期提醒](https://remindcat.pocketjoystudio.com/bill-due-reminders.html): card bills, utilities and rent due-date reminders.
+- [每月支出怎麼盤點？](https://remindcat.pocketjoystudio.com/monthly-expense-review.html): a simple monthly spending review.
+- [功能一覽](https://remindcat.pocketjoystudio.com/features.html): every feature, in Traditional Chinese.
+
 ## Links
 - Website: https://remindcat.pocketjoystudio.com/ (Traditional Chinese), /zh-Hans/, /en/, /ja/, /ko/, /th/
 - All features: https://remindcat.pocketjoystudio.com/en/features.html
